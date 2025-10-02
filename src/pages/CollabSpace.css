@@ -1,0 +1,61 @@
+.collab-space {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.user-box {
+  background-color: #111;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+}
+
+textarea {
+  width: 100%;
+  font-family: monospace;
+  background-color: #222;
+  color: #00ffe0;
+  border: none;
+  padding: 1rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+}
+
+.response {
+  margin-top: 0.5rem;
+  background-color: #222;
+  padding: 0.75rem;
+  border-left: 3px solid #00ffe0;
+  border-radius: 6px;
+}
+.add-user {
+  background-color: #00ffe0;
+  color: #000;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+.timeline-preview {
+  margin-top: 2rem;
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #ff00cc;
+  border-radius: 8px;
+  color: white;
+}
+.copy-button {
+  background-color: #ff00cc;
+  color: white;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 1rem;
+}

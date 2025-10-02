@@ -1,0 +1,37 @@
+.florece {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.flower-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.flower-card {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #ff00cc;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.flower-card blockquote {
+  font-style: italic;
+  color: #ccc;
+  margin-bottom: 0.5rem;
+}
+
+.petal-status p {
+  margin: 0.25rem 0;
+  font-weight: bold;
+  color: #00ffe0;
+}
+.suggestion {
+  margin-top: 1rem;
+  font-style: italic;
+  color: #ffcc00;
+}

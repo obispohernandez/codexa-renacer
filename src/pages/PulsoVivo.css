@@ -1,0 +1,41 @@
+.pulso-vivo {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.pulse-bubbles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.bubble {
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: black;
+  animation: pulse 2s ease-in-out infinite;
+  transition: all 0.3s ease;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(0.9); opacity: 0.7; }
+  50% { transform: scale(1.1); opacity: 1; }
+}
+
+.pulse-suggestion {
+  margin-top: 2rem;
+  background-color: #222;
+  padding: 1rem;
+  border-radius: 8px;
+  color: #ccc;
+}
+
+.pulse-suggestion h3 {
+  color: #ff00cc;
+}

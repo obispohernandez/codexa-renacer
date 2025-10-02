@@ -1,0 +1,39 @@
+.canto-vivo {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.verse-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.verse-block {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  text-align: left;
+  animation: fadeIn 1s ease-in;
+}
+
+.verse-block h3 {
+  color: #ff00cc;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.verse-line {
+  font-style: italic;
+  color: #ccc;
+  font-size: 1.1rem;
+  animation: pulseVerse 4s infinite ease-in-out;
+}
+
+@keyframes pulseVerse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}

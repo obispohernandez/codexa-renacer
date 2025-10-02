@@ -1,0 +1,73 @@
+.showcase {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.fragment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.fragment-card {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  text-align: left;
+  animation: fadeIn 0.8s ease-in;
+}
+
+.fragment-card h4 {
+  color: #00ffe0;
+  margin-bottom: 0.5rem;
+}
+
+.fragment-card .content {
+  margin: 1rem 0;
+  font-family: monospace;
+  color: #ccc;
+}
+
+.fragment-card .emotion {
+  color: #ff00cc;
+  font-style: italic;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fragment-form {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #ff00cc;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.fragment-form input,
+.fragment-form select,
+.fragment-form textarea {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #222;
+  color: white;
+}
+
+.fragment-form button {
+  background-color: #00ffe0;
+  color: #000;
+  font-weight: bold;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

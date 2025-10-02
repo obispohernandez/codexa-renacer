@@ -1,0 +1,41 @@
+.rituales {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.filter-buttons {
+  margin: 1rem 0;
+}
+
+.filter-buttons button {
+  margin: 0.25rem;
+  background-color: #00ffe0;
+  color: #000;
+  font-weight: bold;
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.ritual-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.ritual-card {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #ff00cc;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.ritual-card blockquote {
+  font-style: italic;
+  color: #ccc;
+  margin-top: 0.5rem;
+}

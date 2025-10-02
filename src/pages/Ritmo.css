@@ -1,0 +1,39 @@
+.ritmo {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.calendar-day {
+  background-color: #111;
+  padding: 0.5rem;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.calendar-day .icon {
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+}
+
+.calendar-day details {
+  margin-top: 0.5rem;
+  text-align: left;
+}
+
+.calendar-day pre {
+  background-color: #000;
+  color: #00ffe0;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-family: monospace;
+  white-space: pre-wrap;
+}

@@ -1,0 +1,35 @@
+.live-chat {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #111;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  color: white;
+}
+
+.chat-box {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.chat-message {
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+
+.chat-message.narrador {
+  background-color: #222;
+  border-left: 3px solid #ff00cc;
+}
+
+.chat-message.colaborador {
+  background-color: #222;
+  border-left: 3px solid #00ff88;
+}
+
+.chat-message.mentor {
+  background-color: #222;
+  border-left: 3px solid #00ffe0;
+}

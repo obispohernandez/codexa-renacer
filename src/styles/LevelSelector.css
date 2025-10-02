@@ -1,0 +1,25 @@
+.level-selector {
+  margin: 2rem 0;
+}
+
+.level-options {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.level-options button {
+  background-color: #222;
+  color: white;
+  border: 2px solid #00ffe0;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.level-options button.active {
+  background-color: #00ffe0;
+  color: #000;
+  font-weight: bold;
+}

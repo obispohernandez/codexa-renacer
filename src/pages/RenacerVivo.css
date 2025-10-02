@@ -1,0 +1,36 @@
+.renacer-vivo {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.seed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.seed-card {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.seed-card blockquote {
+  font-style: italic;
+  color: #ccc;
+  margin-bottom: 0.5rem;
+}
+
+.seed-card button {
+  background-color: #ff00cc;
+  color: white;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

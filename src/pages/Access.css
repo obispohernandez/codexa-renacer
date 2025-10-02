@@ -1,0 +1,35 @@
+.access {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+select {
+  padding: 0.5rem;
+  font-size: 1rem;
+  margin: 1rem 0;
+  border-radius: 6px;
+  border: none;
+}
+
+.role-details {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  text-align: left;
+  margin-top: 1rem;
+}
+
+.role-details h3 {
+  color: #00ffe0;
+}
+
+.role-details ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.role-details li {
+  margin-bottom: 0.5rem;
+}

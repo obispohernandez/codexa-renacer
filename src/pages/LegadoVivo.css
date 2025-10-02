@@ -1,0 +1,36 @@
+.legado-vivo {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.poem-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.poem-card {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.poem-card h3 {
+  color: #ff00cc;
+}
+
+.poem-card em {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.poem-line {
+  font-style: italic;
+  color: #ccc;
+  margin: 0.25rem 0;
+  animation: fadeIn 1s ease-in;
+}

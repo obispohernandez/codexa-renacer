@@ -1,0 +1,38 @@
+.timeline {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.timeline-entry {
+  background-color: #111;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.timeline-entry h3 {
+  color: #00ffe0;
+}
+
+.timeline-entry ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.timeline-entry li {
+  margin-bottom: 0.5rem;
+}
+
+.emotion {
+  margin-top: 1rem;
+  color: #ff00cc;
+}
+
+blockquote {
+  margin-top: 1rem;
+  font-style: italic;
+  color: #ccc;
+}

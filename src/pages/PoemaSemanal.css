@@ -1,0 +1,20 @@
+.poema-semanal {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.poem-block {
+  margin-top: 2rem;
+  background-color: #111;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.poem-line {
+  font-style: italic;
+  color: #ccc;
+  margin: 0.5rem 0;
+  animation: fadeIn 1s ease-in;
+}

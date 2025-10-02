@@ -1,0 +1,25 @@
+.codexa-onboarding {
+  background-color: #0a0a23;
+  padding: 2rem;
+  border-radius: 12px;
+  color: white;
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.start-button {
+  margin-top: 2rem;
+  padding: 0.75rem 2rem;
+  background-color: #00ffe0;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.start-button:hover {
+  background-color: #00c0b0;
+}

@@ -1,0 +1,36 @@
+.remember {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.memory-card {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.memory-card blockquote {
+  font-style: italic;
+  color: #ccc;
+  margin-bottom: 0.5rem;
+}
+
+.related-blocks pre {
+  background-color: #000;
+  color: #00ffe0;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-family: monospace;
+  white-space: pre-wrap;
+  margin-top: 0.5rem;
+}

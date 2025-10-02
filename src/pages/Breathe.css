@@ -1,0 +1,53 @@
+.breathe {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.breath-circle {
+  margin: 3rem auto;
+  width: 200px;
+  height: 200px;
+  position: relative;
+}
+
+.circle {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #00ffe0;
+  animation: breathe 6s infinite ease-in-out;
+  opacity: 0.2;
+}
+
+.phrase {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: #ccc;
+  animation: fadeText 6s infinite ease-in-out;
+}
+
+@keyframes breathe {
+  0% { transform: scale(1); opacity: 0.2; }
+  50% { transform: scale(1.3); opacity: 0.4; }
+  100% { transform: scale(1); opacity: 0.2; }
+}
+
+@keyframes fadeText {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+.start-button {
+  background-color: #ff00cc;
+  color: white;
+  font-weight: bold;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

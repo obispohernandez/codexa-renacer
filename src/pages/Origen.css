@@ -1,0 +1,30 @@
+.origen {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.chain-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.chain-card {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.chain-card pre {
+  background-color: #000;
+  color: #00ffe0;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-family: monospace;
+  white-space: pre-wrap;
+  margin-bottom: 0.5rem;
+}

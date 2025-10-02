@@ -1,0 +1,32 @@
+.session {
+  padding: 2rem;
+  color: white;
+}
+
+.session-summary p {
+  margin: 0.5rem 0;
+}
+
+.session-block {
+  margin-top: 2rem;
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+}
+
+.collab-entry, .fragment-entry {
+  margin-top: 1rem;
+  background-color: #222;
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+
+pre {
+  background-color: #000;
+  color: #00ffe0;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-family: monospace;
+  white-space: pre-wrap;
+}

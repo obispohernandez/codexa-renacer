@@ -1,0 +1,8 @@
+.user-box {
+  background-color: #111;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  color: white;
+}

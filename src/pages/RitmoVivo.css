@@ -1,0 +1,50 @@
+.ritmo-vivo {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.calendar-day {
+  background-color: #111;
+  padding: 0.5rem;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 0.9rem;
+  min-height: 80px;
+  transition: background-color 0.3s ease;
+}
+
+.calendar-day .icon {
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+}
+
+.calendar-day details {
+  margin-top: 0.5rem;
+  text-align: left;
+}
+
+.calendar-day blockquote {
+  font-style: italic;
+  color: #ccc;
+  margin-top: 0.25rem;
+}
+
+.ritmo-suggestion {
+  margin-top: 2rem;
+  background-color: #222;
+  padding: 1rem;
+  border-radius: 8px;
+  color: #ccc;
+}
+
+.ritmo-suggestion h3 {
+  color: #ff00cc;
+}

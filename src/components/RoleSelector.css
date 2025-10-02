@@ -1,0 +1,22 @@
+.role-selector {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.role-options button {
+  background-color: #222;
+  color: white;
+  border: 2px solid #00ffe0;
+  padding: 1rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.role-options button.active {
+  background-color: #00ffe0;
+  color: #000;
+  font-weight: bold;
+}

@@ -1,0 +1,18 @@
+.codexa-onboarding {
+  padding: 2rem;
+  text-align: center;
+  color: white;
+}
+
+.codexa-onboarding h2 {
+  color: #00ffe0;
+  margin-bottom: 1rem;
+}
+
+.codexa-onboarding .section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background-color: #111;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+}

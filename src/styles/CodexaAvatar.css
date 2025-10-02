@@ -1,0 +1,56 @@
+.codexa-avatar {
+  margin: 2rem 0;
+  font-size: 2rem;
+  text-align: center;
+  color: #00ffe0;
+}
+
+.avatar-symbol {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+.learn {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.lesson-box {
+  margin-top: 1rem;
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+}
+.about {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+.settings {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+.access {
+  padding: 2rem;
+  color: white;
+  background-color: #000;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}.timeline {
+  padding: 2rem;
+  color: white;
+  max-width: 700px;
+  margin: auto;
+}
+
+.timeline-entry {
+  margin-bottom: 2rem;
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+}

@@ -1,0 +1,38 @@
+.cosecha {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.fragment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.fragment-card {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.fragment-card.selected {
+  background-color: #222;
+  border-left-color: #ff00cc;
+}
+
+.harvest-button {
+  margin-top: 2rem;
+  background-color: #00ffe0;
+  color: #000;
+  font-weight: bold;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

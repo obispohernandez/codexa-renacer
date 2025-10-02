@@ -1,0 +1,29 @@
+.germinacion {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.seed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.seed-card {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.seed-card h3 {
+  color: #ff00cc;
+}
+
+.seed-card p {
+  margin: 0.25rem 0;
+  color: #ccc;
+}

@@ -1,0 +1,40 @@
+.codexa-avatar {
+  margin: 2rem 0;
+  font-size: 2rem;
+  text-align: center;
+  color: #00ffe0;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+.avatar-symbol {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.codexa-avatar.frustrado {
+  animation: shake 0.5s infinite;
+}
+
+.codexa-avatar.inspirado {
+  animation: glow 2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.05); }
+  100% { opacity: 0.6; transform: scale(1); }
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 5px #00ffe0; }
+  50% { text-shadow: 0 0 20px #00ffe0; }
+  100% { text-shadow: 0 0 5px #00ffe0; }
+}

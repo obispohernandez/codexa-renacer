@@ -1,0 +1,26 @@
+.celebration {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.recognition-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.recognition-card {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ff88;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.recognition-card .lesson {
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: #ccc;
+}

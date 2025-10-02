@@ -1,0 +1,35 @@
+.suggestions {
+  margin-top: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.suggestion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.suggestion-card {
+  background-color: #111;
+  padding: 1rem;
+  border-left: 4px solid #00ffe0;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.suggestion-card h4 {
+  color: #00ffe0;
+}
+
+.suggestion-card button {
+  margin-top: 1rem;
+  background-color: #ff00cc;
+  color: white;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
